@@ -3,15 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>hotel</title>
+    <title>stayon</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
 
+    <link rel="stylesheet" href="css/reset.css" type="text/css">
     <link rel="stylesheet" href="css/header.css" type="text/css">
     <link rel="stylesheet" href="css/layout.css" type="text/css">
     <link rel="stylesheet" href="css/footer.css" type="text/css">
-    <link rel="stylesheet" href="css/reset.css" type="text/css">
+
+    <script src="script.js"></script>
 </head>
 <body>
 <svg hidden>
@@ -25,18 +27,27 @@
 </svg>
     <div class="wrap">
         <div class="header_wrap">
-            <header>
+            <header >
                 <!-- 1000px 이하 에서만 보이는 메뉴 버튼 -->
                 <button class="menu_btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="메뉴">
                     <span></span><span></span><span></span>
                 </button>
-                <div class="logo"><h1><a href="#"><img src="" alt="" width="84" height="34"></a></h1></div>
+                <div class="logo">
+                    <h1>
+                        <a href="#">
+                            <picture>
+                                <source media="(max-width:1000px)" srcset="images/logo_small.svg">
+                                <img src="images/logo.svg" alt="스테이온">
+                            </picture>
+                        </a>
+                    </h1>
+                </div>
                 <div class="setting">
                     <ul>
-                        <li><a href="#"><svg class="icon" arial-hidden="true"><use href="#i-help"></svg><span>도움말</span></a></li>
-                        <li><a href="#"><svg class="icon" arial-hidden="true"><use href="#i-globe"></svg><span>한국어</span></a></li>
-                        <li><a href="#"><svg class="icon" arial-hidden="true"><use href="#i-bag"></svg><span>나의 예약</span></a></li>
-                        <li><a href="#"><svg class="icon" arial-hidden="true"><use href="#i-user"></svg><span>로그인 &amp; 회원가입</span></a></li>
+                        <li><a href="#"><svg class="icon" aria-hidden="true"><use href="#i-help"></use></svg><span>도움말</span></a></li>
+                        <li><a href="#"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg><span>한국어</span></a></li>
+                        <li><a href="#"><svg class="icon" aria-hidden="true"><use href="#i-bag"></use></svg><span>나의 예약</span></a></li>
+                        <li><a href="#"><svg class="icon" aria-hidden="true"><use href="#i-user"></use></svg><span>로그인 &amp; 회원가입</span></a></li>
                     </ul>
                 </div>
                 <nav>
@@ -67,7 +78,7 @@
                                 <span class="value" id="dateText"></span>
                                 </button>
                                 <div class="pop calendar" id="calendar" role="group" aria-label="숙박 날짜 선택" hidden>
-                                    <div class="cal_head">
+                                    <div class="cal_head clearfix">
                                         <button type="button" id="prev" aria-label="이전 달">‹</button>
                                         <strong id="month" aria-live="polite"></strong>
                                         <button type="button" id="next" aria-label="다음 달">›</button>
