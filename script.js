@@ -143,3 +143,13 @@ $('search').addEventListener('submit', (e) => {
 });
 
 renderDates();
+
+new Swiper(".travel-swiper", {
+  slidesPerView: 1.2,
+  spaceBetween: 16,
+  navigation: { prevEl: ".nav.prev", nextEl: ".nav.next" },
+  pagination: { el: ".dots", clickable: true },
+  breakpoints: {
+    768: { slidesPerView: 2, spaceBetween: 24 }
+  }
+});

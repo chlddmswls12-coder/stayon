@@ -13,7 +13,7 @@ header {padding:0 60px 0 60px;}
 }
 .logo a {
     display: block;
-    width:131px; height:110px;
+    width:108px; height:110px;
 }
 .logo img {
     display:block;
@@ -54,7 +54,7 @@ header nav {
 }
 header nav li {
     float:left;
-    margin-right:14px;
+    margin-right:16px;
 }
 header nav a:hover {
     text-decoration: underline;

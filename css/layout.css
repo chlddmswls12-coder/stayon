@@ -65,12 +65,12 @@
 .field {
     position: relative;
     float: left;
-    height: 41px;
-    margin-top: 20px;
+    height: 45px;
+    margin-top: 17px;
 }
 .dest { width: 38%;}
 .dates {
-    width: calc(62% - 296px);
+    width: calc(62% - 320px);
     padding: 0 28px 0 11px;
     border-left: 1px dashed #ccc;
 }
@@ -112,11 +112,17 @@
     padding: 0;
     text-align: left;
 }
-.value { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 17px; line-height: 25px; }
+.value {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap; 
+    font-size: 18px; line-height: 25px;
+}
 .submit {
     float: right;
-    width: 296px; height: 42px;
-    margin-top: 19px;
+    width: 320px; height: 52px;
+    margin-top: 14px;
     padding: 0;
     text-align: center;
     border-radius: 99px;
@@ -126,7 +132,14 @@
 }
 .submit:hover { background: #575757; }
 .submit .icon { width: 18px; height: 18px; margin-right: 4px; vertical-align: -2px; stroke-width: 3; }
-.status:not(:empty) { position: absolute; top: 102px; padding: 9px 16px; border-radius: 8px; background: #fff; font-size: 13px; }
+.status:not(:empty) { 
+    position: absolute;
+    top: 110px;
+    padding: 9px 16px; 
+    border-radius: 8px; 
+    background: #fff; 
+    font-size: 13px; 
+}
 
 @media (max-width: 1000px) {
   .hero { width: calc(100% - 32px); } /* 좁은 화면은 양쪽 16px */
@@ -139,7 +152,7 @@
   .field, .submit { float: none; width: 100%; height: auto; margin-top: 0; }
   .dates { margin-top: 14px; padding: 12px 0 0; border: 0; border-top: 1px dashed #ccc; }
   .dest input { width: 100%; }
-  .submit { height: 46px; margin-top: 14px; }
+  .submit { height: 52px; margin-top: 14px; }
   .pop { top: calc(100% + 8px); left: 0; width: 100%; }
   .status:not(:empty) { position: static; margin-top: 10px; }
   .copy { position: static; padding: 70px 4px 40px; }

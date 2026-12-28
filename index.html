@@ -7,13 +7,15 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
 
     <link rel="stylesheet" href="css/reset.css" type="text/css">
     <link rel="stylesheet" href="css/header.css" type="text/css">
     <link rel="stylesheet" href="css/layout.css" type="text/css">
     <link rel="stylesheet" href="css/footer.css" type="text/css">
 
-    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js" defer></script>
 </head>
 <body>
 <svg hidden>
@@ -65,39 +67,189 @@
         <main>
             <section class="hero_wrap">
                 <img class="hero_bg" src="images/hero.png" alt="">
-                    <article class="hero">
-                        <form class="search" id="search" autocomplete="off" novalidate>
-                            <div class="field dest">
-                                <label for="dest"><svg class="icon"><use href="#i-pin"/></svg>여행지</label>
-                                <input id="dest" type="text" placeholder="어디로 떠나고 싶으세요?" role="combobox" aria-expanded="false" aria-controls="places" aria-autocomplete="list">
-                                <ul class="pop places" id="places" role="listbox" aria-label="추천 여행지" hidden></ul>
-                            </div>
-                            <div class="field dates">
-                                <button type="button" id="dateBtn" aria-expanded="false" aria-controls="calendar">
-                                <span class="lbl"><svg class="icon"><use href="#i-cal"/></svg><span id="nights"></span></span>
-                                <span class="value" id="dateText"></span>
-                                </button>
-                                <div class="pop calendar" id="calendar" role="group" aria-label="숙박 날짜 선택" hidden>
-                                    <div class="cal_head clearfix">
-                                        <button type="button" id="prev" aria-label="이전 달">‹</button>
-                                        <strong id="month" aria-live="polite"></strong>
-                                        <button type="button" id="next" aria-label="다음 달">›</button>
-                                    </div>
-                                    <div class="cal_grid cal_week" aria-hidden="true"><span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span></div>
-                                    <div class="cal_grid" id="days"></div>
-                                    <p id="hint"></p>
+                <article class="hero">
+                    <form class="search" id="search" autocomplete="off" novalidate>
+                        <div class="field dest">
+                            <label for="dest"><svg class="icon"><use href="#i-pin"/></svg>여행지</label>
+                            <input id="dest" type="text" placeholder="어디로 떠나고 싶으세요?" role="combobox" aria-expanded="false" aria-controls="places" aria-autocomplete="list">
+                            <ul class="pop places" id="places" role="listbox" aria-label="추천 여행지" hidden></ul>
+                        </div>
+                        <div class="field dates">
+                            <button type="button" id="dateBtn" aria-expanded="false" aria-controls="calendar">
+                            <span class="lbl"><svg class="icon"><use href="#i-cal"/></svg><span id="nights"></span></span>
+                            <span class="value" id="dateText"></span>
+                            </button>
+                            <div class="pop calendar" id="calendar" role="group" aria-label="숙박 날짜 선택" hidden>
+                                <div class="cal_head clearfix">
+                                    <button type="button" id="prev" aria-label="이전 달">‹</button>
+                                    <strong id="month" aria-live="polite"></strong>
+                                    <button type="button" id="next" aria-label="다음 달">›</button>
                                 </div>
+                                <div class="cal_grid cal_week" aria-hidden="true"><span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span></div>
+                                <div class="cal_grid" id="days"></div>
+                                <p id="hint"></p>
                             </div>
-                            <button class="submit" type="submit"><svg class="icon"><use href="#i-search"/></svg>호텔 찾기</button>
-                        </form>
-                        <p class="status" id="status" role="status"></p>
-                        <div class="copy">
+                        </div>
+                        <button class="submit" type="submit"><svg class="icon"><use href="#i-search"/></svg>호텔 찾기</button>
+                    </form>
+                    <p class="status" id="status" role="status"></p>
+                    <div class="copy">
                         <h2>스테이온과 함께해요</h2>
                         <a class="more" href="#">자세히 보기</a>
+                    </div>
+                </article>
+            </section>
+            <section class="exp_wrap">
+                <article class="wrap">
+                    <ul class="exp_list">
+                        <li div class="exp_text">
+                            <div class="text_area"><h2>EXPERIENCES</h2><p>여행의 깊이를 더하는<br>특별한 순간들을 경험해 보세요.</p></div>
+                        </li>
+                        <li div class="exp_item">
+                            <a href="">
+                                <div class="exp_img"><img src=""></div>
+                                <div class="text_wrap"><p class="exp_title">Tran Quoc</p><p class="exp_desc">약 1,500년 역사를 간직한 하노이 최초의 불교 사원</p></div>
+                            </a>
+                        </li>
+                        <li div class="exp_item">
+                            <a href="">
+                                <div class="exp_img"><img src=""></div>
+                                <div class="text_wrap"><p class="exp_title">Tran Quoc</p><p class="exp_desc">약 1,500년 역사를 간직한 하노이 최초의 불교 사원</p></div>
+                            </a>
+                        </li>
+                        <li div class="exp_item">
+                            <a href="">
+                                <div class="exp_img"><img src=""></div>
+                                <div class="text_wrap"><p class="exp_title">Tran Quoc</p><p class="exp_desc">약 1,500년 역사를 간직한 하노이 최초의 불교 사원</p></div>
+                            </a>
+                        </li>
+                        <li div class="exp_item">
+                            <a href="">
+                                <div class="exp_img"><img src=""></div>
+                                <div class="text_wrap"><p class="exp_title">Tran Quoc</p><p class="exp_desc">약 1,500년 역사를 간직한 하노이 최초의 불교 사원</p></div>
+                            </a>
+                        </li>
+                        <li div class="exp_item">
+                            <a href="">
+                                <div class="exp_img"><img src=""></div>
+                                <div class="text_wrap"><p class="exp_title">Tran Quoc</p><p class="exp_desc">약 1,500년 역사를 간직한 하노이 최초의 불교 사원</p></div>
+                            </a>
+                        </li>
+                    </ul>
+                </article>
+            </section>
+            <section class="des_wrap">
+                <article class="des">
+                    <div class="des_text"><h2>Best</h2></div>
+                    <div class="travel">
+                        <div class="travel-view">
+                            <div class="swiper travel-swiper">
+                                <div class="swiper-wrapper">
+                                    <a href="#" class="swiper-slide card">
+                                        <img src="images/seoul.jpg" alt="">
+                                        <span class="card-text">서울, 대한민국 <i class="arrow"></i></span>
+                                    </a>
+                                    <a href="#" class="swiper-slide card">
+                                        <img src="images/shanghai.jpg" alt="">
+                                        <span class="card-text">상하이, 중국 <i class="arrow"></i></span>
+                                    </a>
+                                    <a href="#" class="swiper-slide card">
+                                        <img src="images/tokyo.jpg" alt="">
+                                        <span class="card-text">도쿄, 일본 <i class="arrow"></i></span>
+                                    </a>
+                                </div>
+                            </div>
+                            <button class="nav next" aria-label="다음"><i class="arrow"></i></button>
                         </div>
-                    </article>
+                        <div class="dots"></div>
+                    </div>
+                </article>
+            </section>
+            <section class="plan_wrap">
+                <article class="plan">
+                    <div class="plan_title_wrap"><h2>빠르고 간편하게 세우는 여행 계획</h2><p>테마를 선택하고 대한민국내 최고의 여행지로 떠나보세요</p></div>
+                    <div class="plan_taps">
+                        <button class="tap on">현대 미술</button>
+                        <button class="tap on">해변과 휴식</button>
+                        <button class="tap on">기술 혁신</button>
+                        <button class="tap on">쇼핑 및 아울렛</button>
+                        <button class="tap on">미식 체험</button>
+                        <button class="tap on">럭셔리 스파</button>
+                        <button class="tap on">역사 탐험</button>
+                        <button class="tap on">역사 및 역사 유적</button>
+                        <button class="tap on">자연 탈출</button>
+                        <button class="tap on">겨울 스포츠</button>
+                    </div>
+                    <div class="plan_slider">
+                        <ul class="plan_list">
+                            <li><a href="" class="plan_card"><img src=""><h3 class="plan_name">대구</h3><span class="plan_dist">36km</span></a></li>
+                            <li><a href="" class="plan_card"><img src=""><h3 class="plan_name">대구</h3><span class="plan_dist">36km</span></a></li>
+                            <li><a href="" class="plan_card"><img src=""><h3 class="plan_name">대구</h3><span class="plan_dist">36km</span></a></li>
+                            <li><a href="" class="plan_card"><img src=""><h3 class="plan_name">대구</h3><span class="plan_dist">36km</span></a></li>
+                            <li><a href="" class="plan_card"><img src=""><h3 class="plan_name">대구</h3><span class="plan_dist">36km</span></a></li>
+                            <li><a href="" class="plan_card"><img src=""><h3 class="plan_name">대구</h3><span class="plan_dist">36km</span></a></li>
+                            <li><a href="" class="plan_card"><img src=""><h3 class="plan_name">대구</h3><span class="plan_dist">36km</span></a></li>
+                            <li><a href="" class="plan_card"><img src=""><h3 class="plan_name">대구</h3><span class="plan_dist">36km</span></a></li>
+                            <li><a href="" class="plan_card"><img src=""><h3 class="plan_name">대구</h3><span class="plan_dist">36km</span></a></li>
+                            <li><a href="" class="plan_card"><img src=""><h3 class="plan_name">대구</h3><span class="plan_dist">36km</span></a></li>
+                        </ul>
+                        <button type="button" class="slider_btn btn_next"><svg class="icon"></svg></button>
+                    </div>
+                </article>
             </section>
         </main>
+        <footer>
+            <div class="footer_wrap">
+                <div class="footer_quick">
+                    <ul>
+                        <li><a href="">관광안내<img src="">지역번호<img src=""></a></li>
+                        <li><a href=""><svg class="icon"></svg></a></li>
+                        <li><a href="">관광정보 수정/신규요청<svg class="icon"></svg></a></li>
+                        <li><a href="">관광정보<svg class="icon"></svg></a></li>
+                        <li><a href="">유관기관<svg class="icon"></svg></a></li>
+                    </ul>
+                </div>
+                <div class="footer_top">
+                    <a href="#" class="footer_logo"><img src=""></a>
+                    <div class="footer_top_left">
+                        <p></p>
+                        <p></p>
+                        <p></p>
+                        <p></p>
+                    </div>
+                    <div class="footer_top_right">
+                        <a href="#" class="guide_link">이용가이드<svg class="icon"></svg></a>
+                        <a href="#" class="guide_link">찾아오시는 길<svg class="icon"></svg></a>
+                        <ul class="sns_link">
+                            <li><a href="" class="sns"><svg class="sns"></svg></a></li>
+                            <li><a href="" class="sns"><svg class="sns"></svg></a></li>
+                            <li><a href="" class="sns"><svg class="sns"></svg></a></li>
+                            <li><a href="" class="sns"><svg class="sns"></svg></a></li>
+                            <li><a href="" class="sns"><svg class="sns"></svg></a></li>
+                            <li><a href="" class="sns"><svg class="sns"></svg></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer_bottom">
+                    <ul class="policy_list">
+                        <li><a href="#" class="policy_link">개인정보처리방침</a></li>
+                        <li><a href="#" class="policy_link">이용약관</a></li>
+                        <li><a href="#" class="policy_link">위치기반서비스 이용약관</a></li>
+                        <li><a href="#" class="policy_link">개인위치정보 처리방침</a></li>
+                        <li><a href="#" class="policy_link">저작권정책</a></li>
+                        <li><a href="#" class="policy_link">고객서비스헌장</a></li>
+                        <li><a href="#" class="policy_link">전자우편무단수집거부</a></li>
+                        <li><a href="#" class="policy_link">자주 묻는 질문</a></li>
+                        <li><a href="#" class="policy_link">사이트맵</a></li>
+                    </ul>
+                    <ul class="partner_list">
+                        <li><a href="#"><img src=""></a></li>
+                        <li><a href="#"><img src=""></a></li>
+                        <li><a href="#"><img src=""></a></li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
     </div>
 </body>
 </html>
