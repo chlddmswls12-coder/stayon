@@ -158,3 +158,54 @@
   .copy { position: static; padding: 70px 4px 40px; }
   .copy h2 { font-size: 30px; }
 }
+
+/*exp*/
+.exp_wrap{
+    height:1100px;
+    margin:80px 60px;
+}
+.exp{width: calc(100% - 120px); margin:0 auto;}
+.exp_list>li{
+    float:left;
+    width: calc(100% / 3)
+    /*width:464px; height:405px;*/
+}
+.exp ul{
+    width:100%;
+}
+.text_area{}
+.text_area h3{
+    font-size:48px;
+    line-height:58px;
+    font-family: "Crimson Text", serif;
+    font-weight:400;
+    letter-spacing: .02em;
+}
+.text_area p{
+    font-size:16px;
+    line-height: 26px;
+    margin-top: 12px;
+}
+.exp_item a{display:block;}
+.exp_img{
+    display:block;
+    width:100%; height:232px;
+}
+.text_wrap{
+    margin-top:24px;
+}
+.exp_title{
+    font-size:20px;
+}
+.exp_desc{
+    font-size:14px;
+    margin-top:8px;
+    color:#757575;
+}
+.exp_place{
+    font-size:13px;
+    color:#a38a64;
+    font-weight: 600;
+    margin-top:20px;
+}
+

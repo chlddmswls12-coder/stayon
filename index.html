@@ -6,7 +6,7 @@
     <title>stayon</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&family=Noto+Sans+KR:wght@400;500;700&display=swap">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
 
     <link rel="stylesheet" href="css/reset.css" type="text/css">
@@ -19,13 +19,17 @@
 </head>
 <body>
 <svg hidden>
-  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.3 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.1.9-1.1 1.8M12 16.6v.2"/></symbol>
-  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></symbol>
-  <symbol id="i-bag" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="1.5"/><path d="M9 7V4h6v3"/></symbol>
-  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-7 16-7 16 0z"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-7.500 7-13A7 7 0 0 0 5 9c0 5.500 7 13 7 13z"/><circle cx="12" cy="9" r="2.300"/></symbol>
-  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="1.500"/><path d="M3 10h18M8 2v5M16 2v5"/></symbol>
-  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.500"/><path d="m15 15 6 6"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5"/><path d="M12 17h.01"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><path d="M8 2v3"/><path d="M16 2v3"/><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.375 2.625a1 1 0 0 1 3 3l-9.013 9.014a2 2 0 0 1-.853.505l-2.873.84a.5.5 0 0 1-.62-.62l.84-2.873a2 2 0 0 1 .506-.852z"/></symbol>
 </svg>
     <div class="wrap">
         <div class="header_wrap">
@@ -34,16 +38,7 @@
                 <button class="menu_btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="메뉴">
                     <span></span><span></span><span></span>
                 </button>
-                <div class="logo">
-                    <h1>
-                        <a href="#">
-                            <picture>
-                                <source media="(max-width:1000px)" srcset="images/logo_small.svg">
-                                <img src="images/logo.svg" alt="스테이온">
-                            </picture>
-                        </a>
-                    </h1>
-                </div>
+                <div class="logo"><h1><a href="#"><img src="images/logo.svg" alt="스테이온"></a></h1></div>
                 <div class="setting">
                     <ul>
                         <li><a href="#"><svg class="icon" aria-hidden="true"><use href="#i-help"></use></svg><span>도움말</span></a></li>
@@ -100,39 +95,59 @@
                 </article>
             </section>
             <section class="exp_wrap">
-                <article class="wrap">
-                    <ul class="exp_list">
-                        <li div class="exp_text">
-                            <div class="text_area"><h2>EXPERIENCES</h2><p>여행의 깊이를 더하는<br>특별한 순간들을 경험해 보세요.</p></div>
+                <article class="exp">
+                    <ul class="exp_list clearfix">
+                        <li class="exp_text">
+                            <div class="text_area"><h3>EXPERIENCES</h3><p>여행의 깊이를 더하는<br>특별한 순간들을 경험해 보세요.</p></div>
                         </li>
-                        <li div class="exp_item">
-                            <a href="">
-                                <div class="exp_img"><img src=""></div>
-                                <div class="text_wrap"><p class="exp_title">Tran Quoc</p><p class="exp_desc">약 1,500년 역사를 간직한 하노이 최초의 불교 사원</p></div>
+                        <li class="exp_item">
+                            <a href="#">
+                                <div class="exp_img"><img src="" alt=""></div>
+                                <div class="text_wrap">
+                                    <p class="exp_title">Tran Quoc</p>
+                                    <p class="exp_desc">약 1,500년 역사를 간직한 하노이 최초의 불교 사원</p>
+                                    <p class="exp_place">신라스테이 여수</p>
+                                </div>
                             </a>
                         </li>
-                        <li div class="exp_item">
-                            <a href="">
-                                <div class="exp_img"><img src=""></div>
-                                <div class="text_wrap"><p class="exp_title">Tran Quoc</p><p class="exp_desc">약 1,500년 역사를 간직한 하노이 최초의 불교 사원</p></div>
+                        <li class="exp_item">
+                            <a href="#">
+                                <div class="exp_img"><img src="" alt=""></div>
+                                <div class="text_wrap">
+                                    <p class="exp_title">Tran Quoc</p>
+                                    <p class="exp_desc">약 1,500년 역사를 간직한 하노이 최초의 불교 사원</p>
+                                    <p class="exp_place">신라스테이 여수</p>
+                                </div>
                             </a>
                         </li>
-                        <li div class="exp_item">
-                            <a href="">
-                                <div class="exp_img"><img src=""></div>
-                                <div class="text_wrap"><p class="exp_title">Tran Quoc</p><p class="exp_desc">약 1,500년 역사를 간직한 하노이 최초의 불교 사원</p></div>
+                        <li class="exp_item">
+                            <a href="#">
+                                <div class="exp_img"><img src="" alt=""></div>
+                                <div class="text_wrap">
+                                    <p class="exp_title">Tran Quoc</p>
+                                    <p class="exp_desc">약 1,500년 역사를 간직한 하노이 최초의 불교 사원</p>
+                                    <p class="exp_place">신라스테이 여수</p>
+                                </div>
                             </a>
                         </li>
-                        <li div class="exp_item">
-                            <a href="">
-                                <div class="exp_img"><img src=""></div>
-                                <div class="text_wrap"><p class="exp_title">Tran Quoc</p><p class="exp_desc">약 1,500년 역사를 간직한 하노이 최초의 불교 사원</p></div>
+                        <li class="exp_item">
+                            <a href="#">
+                                <div class="exp_img"><img src="" alt=""></div>
+                                <div class="text_wrap">
+                                    <p class="exp_title">Tran Quoc</p>
+                                    <p class="exp_desc">약 1,500년 역사를 간직한 하노이 최초의 불교 사원</p>
+                                    <p class="exp_place">신라스테이 여수</p>
+                                </div>
                             </a>
                         </li>
-                        <li div class="exp_item">
-                            <a href="">
-                                <div class="exp_img"><img src=""></div>
-                                <div class="text_wrap"><p class="exp_title">Tran Quoc</p><p class="exp_desc">약 1,500년 역사를 간직한 하노이 최초의 불교 사원</p></div>
+                        <li class="exp_item">
+                            <a href="#">
+                                <div class="exp_img"><img src="" alt=""></div>
+                                <div class="text_wrap">
+                                    <p class="exp_title">Tran Quoc</p>
+                                    <p class="exp_desc">약 1,500년 역사를 간직한 하노이 최초의 불교 사원</p>
+                                    <p class="exp_place">신라스테이 여수</p>
+                                </div>
                             </a>
                         </li>
                     </ul>
@@ -147,19 +162,19 @@
                                 <div class="swiper-wrapper">
                                     <a href="#" class="swiper-slide card">
                                         <img src="images/seoul.jpg" alt="">
-                                        <span class="card-text">서울, 대한민국 <i class="arrow"></i></span>
+                                        <span class="card-text">서울, 대한민국 <svg class="icon" aria-hidden="true"><use href="#i-next"></use></svg></span>
                                     </a>
                                     <a href="#" class="swiper-slide card">
                                         <img src="images/shanghai.jpg" alt="">
-                                        <span class="card-text">상하이, 중국 <i class="arrow"></i></span>
+                                        <span class="card-text">상하이, 중국 <svg class="icon" aria-hidden="true"><use href="#i-next"></use></svg></span>
                                     </a>
                                     <a href="#" class="swiper-slide card">
                                         <img src="images/tokyo.jpg" alt="">
-                                        <span class="card-text">도쿄, 일본 <i class="arrow"></i></span>
+                                        <span class="card-text">도쿄, 일본 <svg class="icon" aria-hidden="true"><use href="#i-next"></use></svg></span>
                                     </a>
                                 </div>
                             </div>
-                            <button class="nav next" aria-label="다음"><i class="arrow"></i></button>
+                            <button class="icon" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-next"></use></svg></button>
                         </div>
                         <div class="dots"></div>
                     </div>
@@ -193,7 +208,7 @@
                             <li><a href="" class="plan_card"><img src=""><h3 class="plan_name">대구</h3><span class="plan_dist">36km</span></a></li>
                             <li><a href="" class="plan_card"><img src=""><h3 class="plan_name">대구</h3><span class="plan_dist">36km</span></a></li>
                         </ul>
-                        <button type="button" class="slider_btn btn_next"><svg class="icon"></svg></button>
+                        <button type="button" class="slider_btn btn_next"><svg class="icon" aria-hidden="true"><use href="#i-next"></use></svg></button>
                     </div>
                 </article>
             </section>
@@ -203,10 +218,9 @@
                 <div class="footer_quick">
                     <ul>
                         <li><a href="">관광안내<img src="">지역번호<img src=""></a></li>
-                        <li><a href=""><svg class="icon"></svg></a></li>
-                        <li><a href="">관광정보 수정/신규요청<svg class="icon"></svg></a></li>
-                        <li><a href="">관광정보<svg class="icon"></svg></a></li>
-                        <li><a href="">유관기관<svg class="icon"></svg></a></li>
+                        <li><a href="">관광정보 수정/신규요청<svg class="icon" aria-hidden="true"><use href="#i-edit"></use></svg></a></li>
+                        <li><a href="">관광정보<svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></a></li>
+                        <li><a href="">유관기관<svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></a></li>
                     </ul>
                 </div>
                 <div class="footer_top">
@@ -218,8 +232,8 @@
                         <p></p>
                     </div>
                     <div class="footer_top_right">
-                        <a href="#" class="guide_link">이용가이드<svg class="icon"></svg></a>
-                        <a href="#" class="guide_link">찾아오시는 길<svg class="icon"></svg></a>
+                        <a href="#" class="guide_link">이용가이드<svg class="icon" aria-hidden="true"><use href="#i-next"></use></svg></a>
+                        <a href="#" class="guide_link">찾아오시는 길<svg class="icon" aria-hidden="true"><use href="#i-next"></use></svg></a>
                         <ul class="sns_link">
                             <li><a href="" class="sns"><svg class="sns"></svg></a></li>
                             <li><a href="" class="sns"><svg class="sns"></svg></a></li>

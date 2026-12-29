@@ -13,11 +13,11 @@ header {padding:0 60px 0 60px;}
 }
 .logo a {
     display: block;
-    width:108px; height:110px;
+    width:180px; height:110px;
 }
 .logo img {
     display:block;
-    width:108px;
+    width:180px;
     height:100%;
     margin:0 auto;
     object-fit: contain;
