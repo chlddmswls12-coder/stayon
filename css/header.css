@@ -26,13 +26,14 @@ header {padding:0 60px 0 60px;}
 /*setting*/
 .setting{
     float:right;
+    width:calc(100% - 332px);
     margin:12px 0;
     font-size:14px;
     line-height:20px;
     color:#1c1c1c;
 }
 .setting li {
-    float:left;
+    float:right;
     margin-left:15px;
 }
 .setting a{display:block;}
@@ -45,7 +46,6 @@ header {padding:0 60px 0 60px;}
 /*nav*/
 header nav {
     float:left;
-    clear:right;
     margin-top:25px;
     font-size:14px;
     font-weight: 700;
